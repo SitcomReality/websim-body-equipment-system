@@ -28,9 +28,9 @@ export class BodyView {
       const isLast = index === path.length - 1;
       const className = isLast ? 'breadcrumb-item current' : 'breadcrumb-item';
       return `<span class="${className}" data-part-id="${part.id}">${part.name}</span>`;
-    }).join('<span class="breadcrumb-separator">></span>');
+    }).join('<span class="breadcrumb-separator"> \u00BB </span>');
     
-    return `<div class="breadcrumb">${items}</div>`;
+    return `<div class="breadcrumb" style="background: var(--black); color: var(--lcyan); padding: 2px 4px;">ROOT ${items}</div>`;
   }
   
   renderBodyPart(part, isRoot = false) {

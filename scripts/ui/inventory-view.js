@@ -22,12 +22,13 @@ export class InventoryView {
     this.state.character.inventory.forEach(item => {
       const equippedPart = this.equipmentSystem.isEquipped(item.id);
       const className = equippedPart ? 'inventory-item selected' : 'inventory-item';
+      const indicator = equippedPart ? '\u25BA' : ' ';
       
       html += `
         <div class="${className}" 
              draggable="true"
              data-item-id="${item.id}">
-          <div class="item-name">${item.name}</div>
+          <div class="item-name">${indicator} ${item.name}</div>
           <div class="item-stat">${item.weight}</div>
           <div class="item-stat">${item.diameter}</div>
           <div class="item-stat">${item.height}</div>

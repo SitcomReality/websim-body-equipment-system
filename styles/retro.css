@@ -1,29 +1,50 @@
 :root {
-  --bg-primary: #000;
-  --fg-primary: #0f0;
-  --bg-panel: #001100;
-  --border-color: #0f0;
-  --highlight: #00ff00;
-  --dim: #008800;
-  --selection: #004400;
+  /* DOS 16-Color Palette */
+  --black: #000000;
+  --blue: #0000AA;
+  --green: #00AA00;
+  --cyan: #00AAAA;
+  --red: #AA0000;
+  --magenta: #AA00AA;
+  --brown: #AA5500;
+  --lgray: #AAAAAA;
+  --dgray: #555555;
+  --lblue: #5555FF;
+  --lgreen: #55FF55;
+  --lcyan: #55FFFF;
+  --lred: #FF5555;
+  --lmagenta: #FF55FF;
+  --yellow: #FFFF55;
+  --white: #FFFFFF;
+
+  --bg-primary: var(--blue);
+  --fg-primary: var(--white);
+  --bg-panel: var(--blue);
+  --border-color: var(--lcyan);
+  --highlight: var(--yellow);
+  --dim: var(--lgray);
+  --selection: var(--cyan);
 }
 
 .panel {
   background: var(--bg-panel);
-  border: 2px solid var(--border-color);
+  border: 2px solid var(--white);
+  box-shadow: 8px 8px 0px var(--black);
   display: flex;
   flex-direction: column;
   overflow: hidden;
+  margin: 4px;
 }
 
 .panel-title {
-  background: var(--border-color);
-  color: var(--bg-primary);
-  padding: 4px 8px;
+  background: var(--white);
+  color: var(--blue);
+  padding: 2px 8px;
   font-weight: bold;
-  font-size: 14px;
-  letter-spacing: 2px;
-  border-bottom: 2px solid var(--border-color);
+  font-size: 12px;
+  text-align: center;
+  border-bottom: 2px solid var(--white);
+  text-transform: uppercase;
 }
 
 .panel-content {

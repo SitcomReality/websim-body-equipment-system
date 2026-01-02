@@ -38,25 +38,25 @@
 }
 
 .body-part-equipped {
-  color: var(--highlight);
+  color: var(--lgreen);
   margin-left: 8px;
   font-size: 10px;
 }
 
 .body-children {
   margin-left: 16px;
-  border-left: 1px solid var(--dim);
+  border-left: 2px dotted var(--lgray);
   padding-left: 8px;
 }
 
 .body-part.drop-target {
-  background: var(--highlight);
-  color: var(--bg-primary);
+  background: var(--lgreen);
+  color: var(--black);
 }
 
 .body-part.drop-invalid {
-  background: #440000;
-  color: #ff0000;
+  background: var(--red);
+  color: var(--white);
 }
 
 .breadcrumb {

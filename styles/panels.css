@@ -19,11 +19,11 @@
 
 .effect-item {
   padding: 4px;
-  border-bottom: 1px solid var(--dim);
+  border-bottom: 1px solid var(--selection);
 }
 
 .effect-value {
-  color: var(--highlight);
+  color: var(--lcyan);
   font-weight: bold;
 }
 
