@@ -1,0 +1,58 @@
+#pixel-view {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  min-height: 150px;
+}
+
+.pixel-art {
+  image-rendering: pixelated;
+  image-rendering: crisp-edges;
+  font-size: 48px;
+  line-height: 1;
+  text-align: center;
+}
+
+#effects-list {
+  font-size: 12px;
+}
+
+.effect-item {
+  padding: 4px;
+  border-bottom: 1px solid var(--dim);
+}
+
+.effect-value {
+  color: var(--highlight);
+  font-weight: bold;
+}
+
+#info-content {
+  font-size: 12px;
+  line-height: 1.5;
+}
+
+.info-section {
+  margin-bottom: 12px;
+  padding-bottom: 8px;
+  border-bottom: 1px solid var(--dim);
+}
+
+.info-label {
+  color: var(--dim);
+  margin-right: 8px;
+}
+
+.info-value {
+  color: var(--highlight);
+}
+
+.glossary-term {
+  color: var(--highlight);
+  text-decoration: underline;
+  cursor: pointer;
+}
+
+.glossary-term:hover {
+  color: #fff;
+}

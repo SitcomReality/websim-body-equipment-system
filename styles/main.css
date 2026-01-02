@@ -1,0 +1,66 @@
+@import url('styles/retro.css');
+@import url('styles/panels.css');
+@import url('styles/body.css');
+@import url('styles/inventory.css');
+
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  background: #000;
+  color: #0f0;
+  font-family: 'Courier New', monospace;
+  overflow: hidden;
+  height: 100vh;
+}
+
+#app {
+  height: 100vh;
+  display: flex;
+  flex-direction: column;
+}
+
+#panel-container {
+  flex: 1;
+  display: grid;
+  gap: 2px;
+  padding: 2px;
+  background: #0f0;
+  overflow: hidden;
+}
+
+@media (min-width: 768px) {
+  #panel-container {
+    grid-template-columns: 1fr 1fr 1fr;
+    grid-template-rows: 1fr 1fr;
+    grid-template-areas:
+      "view body effects"
+      "view inventory info";
+  }
+  
+  #view-panel { grid-area: view; }
+  #body-panel { grid-area: body; }
+  #effects-panel { grid-area: effects; }
+  #inventory-panel { grid-area: inventory; }
+  #info-panel { grid-area: info; }
+}
+
+@media (max-width: 767px) {
+  #panel-container {
+    grid-template-columns: 1fr 1fr;
+    grid-template-rows: auto auto auto;
+    grid-template-areas:
+      "view view"
+      "body effects"
+      "inventory info";
+  }
+  
+  #view-panel { grid-area: view; }
+  #body-panel { grid-area: body; }
+  #effects-panel { grid-area: effects; }
+  #inventory-panel { grid-area: inventory; }
+  #info-panel { grid-area: info; }
+}

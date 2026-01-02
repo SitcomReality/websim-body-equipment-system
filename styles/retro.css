@@ -1,0 +1,79 @@
+:root {
+  --bg-primary: #000;
+  --fg-primary: #0f0;
+  --bg-panel: #001100;
+  --border-color: #0f0;
+  --highlight: #00ff00;
+  --dim: #008800;
+  --selection: #004400;
+}
+
+.panel {
+  background: var(--bg-panel);
+  border: 2px solid var(--border-color);
+  display: flex;
+  flex-direction: column;
+  overflow: hidden;
+}
+
+.panel-title {
+  background: var(--border-color);
+  color: var(--bg-primary);
+  padding: 4px 8px;
+  font-weight: bold;
+  font-size: 14px;
+  letter-spacing: 2px;
+  border-bottom: 2px solid var(--border-color);
+}
+
+.panel-content {
+  flex: 1;
+  overflow-y: auto;
+  overflow-x: hidden;
+  padding: 8px;
+  position: relative;
+}
+
+.panel-content::-webkit-scrollbar {
+  width: 12px;
+  background: var(--bg-primary);
+}
+
+.panel-content::-webkit-scrollbar-thumb {
+  background: var(--border-color);
+  border: 1px solid var(--bg-primary);
+}
+
+.clickable {
+  cursor: pointer;
+  transition: background 0.1s;
+}
+
+.clickable:hover {
+  background: var(--selection);
+}
+
+.selected {
+  background: var(--selection);
+  outline: 1px solid var(--highlight);
+}
+
+button {
+  background: var(--bg-primary);
+  color: var(--fg-primary);
+  border: 2px solid var(--border-color);
+  padding: 6px 12px;
+  font-family: 'Courier New', monospace;
+  font-size: 12px;
+  cursor: pointer;
+  letter-spacing: 1px;
+}
+
+button:hover {
+  background: var(--border-color);
+  color: var(--bg-primary);
+}
+
+button:active {
+  transform: translateY(1px);
+}

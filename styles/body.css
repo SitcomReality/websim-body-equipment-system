@@ -1,0 +1,87 @@
+#body-visual {
+  font-size: 11px;
+  user-select: none;
+}
+
+.body-part {
+  padding: 4px 8px;
+  margin: 2px 0;
+  border: 1px solid transparent;
+  cursor: pointer;
+  position: relative;
+}
+
+.body-part:hover {
+  border-color: var(--dim);
+  background: var(--selection);
+}
+
+.body-part.selected {
+  border-color: var(--highlight);
+  background: var(--selection);
+}
+
+.body-part.zoomed {
+  background: var(--bg-primary);
+  border-color: var(--highlight);
+}
+
+.body-part-name {
+  display: inline-block;
+  min-width: 100px;
+}
+
+.body-part-diameter {
+  color: var(--dim);
+  margin-left: 8px;
+  font-size: 10px;
+}
+
+.body-part-equipped {
+  color: var(--highlight);
+  margin-left: 8px;
+  font-size: 10px;
+}
+
+.body-children {
+  margin-left: 16px;
+  border-left: 1px solid var(--dim);
+  padding-left: 8px;
+}
+
+.body-part.drop-target {
+  background: var(--highlight);
+  color: var(--bg-primary);
+}
+
+.body-part.drop-invalid {
+  background: #440000;
+  color: #ff0000;
+}
+
+.breadcrumb {
+  padding: 4px 8px;
+  margin-bottom: 8px;
+  border-bottom: 1px solid var(--border-color);
+  font-size: 11px;
+}
+
+.breadcrumb-item {
+  display: inline;
+  color: var(--dim);
+  cursor: pointer;
+}
+
+.breadcrumb-item:hover {
+  color: var(--highlight);
+}
+
+.breadcrumb-separator {
+  margin: 0 4px;
+  color: var(--dim);
+}
+
+.breadcrumb-item.current {
+  color: var(--highlight);
+  font-weight: bold;
+}
