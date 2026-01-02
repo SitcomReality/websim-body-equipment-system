@@ -1,7 +1,7 @@
-@import url('styles/retro.css');
-@import url('styles/panels.css');
-@import url('styles/body.css');
-@import url('styles/inventory.css');
+@import url('./retro.css');
+@import url('./panels.css');
+@import url('./body.css');
+@import url('./inventory.css');
 
 * {
   margin: 0;
